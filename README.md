@@ -62,9 +62,6 @@ Instead of keeping ideas on paper or relying on heavy local desktop setups, I fo
 
 ## 📊 GitHub Stats & Activity
 
-## 📊 GitHub Stats & Activity
-## 📊 GitHub Stats & Activity
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuratCandasBozyigit&theme=tokyonight&hide_border=true" />
 </p>
